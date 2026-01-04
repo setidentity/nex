@@ -1,0 +1,3 @@
+[+] full rewrite
+[+] new hookfunction
+[+] gay
